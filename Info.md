@@ -10,7 +10,7 @@ This feature adds a buff to beacon that allows the player to fly inside the beac
 ### Endless Rod
 A version of the End Rod without the end bit.  
 
-![](https://github.com/iamshift/BigExtras/blob/main/end_rod.jpg)  
+![](https://github.com/iamshift/BigExtras/blob/main/end_rod.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/end_rod.jpg)  
 
 ### Mover and Mover Wand
 A block that allows the player to do wireless piston work.  
