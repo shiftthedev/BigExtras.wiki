@@ -49,7 +49,7 @@ An extra campfire that can be place and functions underwater.
 ### Black and White Sand
 An extra set of sandy blocks and all its derivatives.  
 
-![](https://github.com/iamshift/BigExtras/blob/main/white_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/black_sand.gif)  
+![]() ![](https://github.com/iamshift/BigExtras/blob/main/black_sand.gif)  
 ![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone.jpg)  
 ![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_from_black.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_from_white.jpg)  
 ![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_slab.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_slab.jpg)  
