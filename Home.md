@@ -29,12 +29,13 @@ An extra trapdoor made of Packed Ice that is slippery like it.
 
 ![](https://github.com/iamshift/BigExtras/blob/main/ice_trapdoor.jpg)  
 
-### Invisible and Invisible (Entities)
-Two invisible blocks. Both prevent fluids from passing through and the (Entities) prevents all but the player.  
+### Invisible, Invisible (Entities) and Invisible (Nothing)
+Three invisible blocks. All prevent fluids from passing through, the (Entities) prevents all but the player and the (Nothing) prevents everything.  
 When held they will show all the placed ones nearby similar to how the Barrier block works.  
 
 ![](https://github.com/iamshift/BigExtras/blob/main/invisible.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/invisible_entities.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_entities.jpg)  
+![](https://github.com/iamshift/BigExtras/blob/main/invisible_entities_v2.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_entities.jpg)  
+![](https://github.com/iamshift/BigExtras/blob/main/invisible_nothing.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_nothing.jpg)  
 
 ### Underwater Torch
 An extra torch that can be place and functions underwater.  
