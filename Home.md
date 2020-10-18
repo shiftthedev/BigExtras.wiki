@@ -16,6 +16,8 @@ A version of the End Rod without the end bit.
 A block that allows the player to do wireless piston work.  
 By right-clicking a moveable block with the Mover Wand and then the Mover block you will link them. The direction it moves is the oposite of the face clicked.  
 Shift right-click the Mover to clear it's target and shift right-click the air to clear the Mover Wand target.  
+Right-clicking with a Redstone Torch will increase the range and Sneak + Right-click will reduce it.  
+Max range a Mover can move a block is 25 blocks.  
 
 ![](https://github.com/iamshift/BigExtras/blob/main/mover.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/mover_wand.jpg)  
 
