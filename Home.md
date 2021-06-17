@@ -36,8 +36,9 @@ An extra trapdoor made of Packed Ice that is slippery like it.
 ![](https://github.com/iamshift/BigExtras/blob/main/ice_trapdoor.jpg)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
-### Invisible, Invisible (Entities) and Invisible (Nothing)
-Three invisible blocks. All prevent fluids from passing through, the (Entities) prevents all but the player and the (Nothing) prevents everything.  
+### Invisible, Invisible (Entities) and Invisible (Nothing / All [since 1.5.1])
+Three invisible blocks. The Invisible (Entities) prevents all but the player and the Invisible (Nothing / All [since 1.5.1]) prevents everything.  
+Since 1.5.1 they all are Waterloggable.
 When held they will show all the placed ones nearby similar to how the Barrier block works.  
 
 ![](https://github.com/iamshift/BigExtras/blob/main/invisible.jpg)  
