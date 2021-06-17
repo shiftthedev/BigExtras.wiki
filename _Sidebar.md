@@ -3,7 +3,7 @@
 [Mover and Mover Wand](https://github.com/iamshift/BigExtras/wiki#mover-and-mover-wand)  
 [Slimier](https://github.com/iamshift/BigExtras/wiki#slimier)  
 [Ice Trapdoor](https://github.com/iamshift/BigExtras/wiki#ice-trapdoor)  
-[Invisible, Invisible (Entities) and Invisible (Nothing)](https://github.com/iamshift/BigExtras/wiki#invisible-invisible-entities-and-invisible-nothing)  
+[Invisible, Invisible (Entities) and Invisible (Nothing / All)](https://github.com/iamshift/BigExtras/wiki#invisible-invisible-entities-and-invisible-nothing)  
 [Underwater Torch](https://github.com/iamshift/BigExtras/wiki#underwater-torch)  
 [Underwater Campfire](https://github.com/iamshift/BigExtras/wiki#underwater-campfire)  
 [Black and White Sand](https://github.com/iamshift/BigExtras/wiki#black-and-white-sand)  
