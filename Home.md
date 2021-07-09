@@ -5,7 +5,7 @@ All features can be enabled/disabled in the config file.
 ### Netherite Bow
 A stronger bow that fires faster and further.  
 
-![](https://github.com/iamshift/BigExtras/blob/main/NetheriteBow.png)  
+![](https://github.com/iamshift/BigExtras/blob/main/netherite_bow.png)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
 ### Beacon Flight
@@ -50,7 +50,7 @@ When held they will show all the placed ones nearby similar to how the Barrier b
 ![](https://github.com/iamshift/BigExtras/blob/main/invisible.jpg)  
 ![](https://github.com/iamshift/BigExtras/blob/main/invisible_entities_v2.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_entities.jpg)  
 ![](https://github.com/iamshift/BigExtras/blob/main/invisible_nothing.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_nothing.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/WaterInviBlock.png)  
+![](https://github.com/iamshift/BigExtras/blob/main/water_invisibel_block.png)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
 ### Underwater Torch
