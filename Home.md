@@ -2,6 +2,12 @@
 Here you can find all the recipes and info about the mod.  
 All features can be enabled/disabled in the config file.  
 
+### Netherite Bow
+A stronger bow that fires faster and further.  
+
+![](https://github.com/iamshift/BigExtras/blob/main/NetheriteBow.jpg)  
+[To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
+
 ### Beacon Flight
 This feature adds a buff to beacon that allows the player to fly inside the beacon area of effect.  
 
@@ -43,7 +49,7 @@ When held they will show all the placed ones nearby similar to how the Barrier b
 
 ![](https://github.com/iamshift/BigExtras/blob/main/invisible.jpg)  
 ![](https://github.com/iamshift/BigExtras/blob/main/invisible_entities_v2.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_entities.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/invisible_nothing.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_nothing.jpg)  
+![](https://github.com/iamshift/BigExtras/blob/main/invisible_nothing.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/invisible_from_nothing.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/WaterInviBlock.jpg)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
 ### Underwater Torch
