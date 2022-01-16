@@ -69,7 +69,8 @@ An extra campfire that can be place and functions underwater.
 Extra set of sandy blocks and all its derivatives.  
 Added in 1.6.0 - Yellow and Orange  
 
-![](https://github.com/iamshift/BigExtras/blob/main/white_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/black_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/orange_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/yellow_sand.gif)  
+![](https://github.com/iamshift/BigExtras/blob/main/white_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/black_sand.gif)  
+![](https://github.com/iamshift/BigExtras/blob/main/orange_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/yellow_sand.gif)  
 ![](https://github.com/iamshift/BigExtras/blob/main/sand_variants.png)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
@@ -77,8 +78,6 @@ Added in 1.6.0 - Yellow and Orange
 Added in 1.6.0.  
 Extra derivatives of Tinted glass.  
 
-![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_pane.png)  
-![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_slab.png)  
-![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_stairs.png)  
-![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_wall.png)  
+![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_pane.png) ![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_slab.png)  
+![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_stairs.png) ![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_wall.png)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
