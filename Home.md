@@ -65,21 +65,20 @@ An extra campfire that can be place and functions underwater.
 ![](https://github.com/iamshift/BigExtras/blob/main/underwater_campfire.jpg)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
-### Black and White Sand
-An extra set of sandy blocks and all its derivatives.  
+### Extra Sands
+Extra set of sandy blocks and all its derivatives.  
+Added in 1.6.0 - Yellow and Orange  
 
-![](https://github.com/iamshift/BigExtras/blob/main/white_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/black_sand.gif)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_from_black.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_from_white.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_slab.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_slab.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_stairs.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_stairs.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_wall.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_wall.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_chiseled.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_chiseled.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_chiseled_from_black.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_chiseled_from_white.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_cut.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_cut.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_cut_from_black.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_cut_from_white.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_cut_slab.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_cut_slab.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_smooth_from_black.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_smooth_from_white.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_smooth_slab.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_smooth_slab.jpg)  
-![](https://github.com/iamshift/BigExtras/blob/main/white_sandstone_smooth_stairs.jpg) ![](https://github.com/iamshift/BigExtras/blob/main/black_sandstone_smooth_stairs.jpg)  
+![](https://github.com/iamshift/BigExtras/blob/main/white_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/black_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/orange_sand.gif) ![](https://github.com/iamshift/BigExtras/blob/main/yellow_sand.gif)  
+![](https://github.com/iamshift/BigExtras/blob/main/sand_variants.png)  
+[To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
+
+### Extra Tinted Glass
+Added in 1.6.0.  
+Extra derivatives of Tinted glass.  
+
+![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_pane.png)  
+![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_slab.png)  
+![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_stairs.png)  
+![](https://github.com/iamshift/BigExtras/blob/main/tinted_glass_wall.png)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
