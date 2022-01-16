@@ -7,4 +7,5 @@
 [Invisible, Invisible (Entities) and Invisible (Nothing / All)](https://github.com/iamshift/BigExtras/wiki#invisible-invisible-entities-and-invisible-nothing)  
 [Underwater Torch](https://github.com/iamshift/BigExtras/wiki#underwater-torch)  
 [Underwater Campfire](https://github.com/iamshift/BigExtras/wiki#underwater-campfire)  
-[Black and White Sand](https://github.com/iamshift/BigExtras/wiki#black-and-white-sand)  
+[Extra Sands](https://github.com/iamshift/BigExtras/wiki#extra-sands)  
+[Extra Tinted Glass](https://github.com/iamshift/BigExtras/wiki#extra-tinted-glass)  
