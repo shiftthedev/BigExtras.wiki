@@ -2,7 +2,7 @@
 Here you can find all the recipes and info about the mod.  
 All features can be enabled/disabled in the config file.  
 
-### Strong Bow
+### Netherite Bow
 A stronger bow that fires faster and further.  
 
 ![](https://github.com/iamshift/BigExtras/blob/main/netherite_bow.png)  
