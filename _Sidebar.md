@@ -1,4 +1,4 @@
-[Strong Bow](https://github.com/iamshift/BigExtras/wiki#netherite-bow)  
+[Netherite Bow](https://github.com/iamshift/BigExtras/wiki#netherite-bow)  
 [Beacon Flight](https://github.com/iamshift/BigExtras/wiki#beacon-flight)  
 [Endless Rod](https://github.com/iamshift/BigExtras/wiki#endless-rod)  
 [Mover and Mover Wand](https://github.com/iamshift/BigExtras/wiki#mover-and-mover-wand)  
