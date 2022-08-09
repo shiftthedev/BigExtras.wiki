@@ -8,6 +8,12 @@ A stronger bow that fires faster and further.
 ![](https://github.com/iamshift/BigExtras/blob/main/netherite_bow.png)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
+### Netherite Crossbow
+A stronger crossbow that readies faster and and fires further.  
+
+![](https://raw.githubusercontent.com/iamshift/BigExtras/main/netherite_crossbow.png)  
+[To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
+
 ### Beacon Flight
 This feature adds a buff to beacon that allows the player to fly inside the beacon area of effect.  
 
