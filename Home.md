@@ -11,7 +11,7 @@ A stronger bow that fires faster and further.
 ### Netherite Crossbow
 A stronger crossbow that readies faster and and fires further.  
 
-![]()  
+![](https://raw.githubusercontent.com/iamshift/BigExtras/main/netherite_crossbow_v2.png)  
 [To Top](https://github.com/iamshift/BigExtras/wiki#welcome-to-the-bigextras-wiki)  
 
 ### Beacon Flight
